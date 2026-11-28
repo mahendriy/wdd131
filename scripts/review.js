@@ -52,14 +52,23 @@ function markAsCounted(reviewId) {
 
 let reviewCount = readReviewCount();
 
+function readPendingReviewId() {
+  try {
+    return sessionStorage.getItem("pendingReviewId");
+  } catch (error) {
+    return null;
+  }
+}
+
 // Only a submitted form increases the count, and each submission is counted once.
 if (isSubmission) {
-  const reviewId = params.get("reviewId");
+  const reviewId = params.get("reviewId") || readPendingReviewId();
+  const countKey = reviewId || `query:${params.toString()}`;
 
-  if (!hasBeenCounted(reviewId)) {
+  if (!hasBeenCounted(countKey)) {
     reviewCount += 1;
     saveReviewCount(reviewCount);
-    markAsCounted(reviewId);
+    markAsCounted(countKey);
   }
 }
 

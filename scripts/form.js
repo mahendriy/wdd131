@@ -21,10 +21,16 @@ installDate.max = localToday;
 
 // Give each submission a unique ID so a page refresh does not add another review.
 const reviewForm = document.querySelector(".review-form");
-const reviewId = document.querySelector("#reviewId");
 
 reviewForm.addEventListener("submit", () => {
-  reviewId.value = `${Date.now()}-${Math.random().toString(36).slice(2, 9)}`;
+  try {
+    sessionStorage.setItem(
+      "pendingReviewId",
+      `${Date.now()}-${Math.random().toString(36).slice(2, 9)}`
+    );
+  } catch (error) {
+    // The form still submits if session storage is unavailable.
+  }
 });
 
 // Common footer content.

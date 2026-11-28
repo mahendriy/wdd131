@@ -547,10 +547,14 @@ input[type="submit"]:focus-visible {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    transition-duration: 0.01ms !important;
+  input[type="text"],
+  input[type="date"],
+  select,
+  textarea,
+  .rating-option label,
+  .checkbox-option,
+  input[type="submit"],
+  .back-link {
+    transition: none;
   }
 }

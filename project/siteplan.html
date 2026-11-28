@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website planning document for MadaSnack, a site about traditional Malagasy snacks, recipes, and food culture.">
+    <meta name="author" content="Jean Mahandrisoa Razafintsalama">
+    <title>MadaSnack | Website Planning Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Karla:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+<body>
+    <header class="page-header">
+        <a class="brand" href="#site-name">
+            <img src="images/foodlogo.svg" alt="" width="38" height="38">
+            <span>MadaSnack</span>
+        </a>
+        <p class="doc-label">Website Planning Document</p>
+        <nav aria-label="Site plan sections">
+            <ul>
+                <li><a href="#site-name">Site Name</a></li>
+                <li><a href="#site-purpose">Purpose</a></li>
+                <li><a href="#scenarios">Scenarios</a></li>
+                <li><a href="#color-schema">Colors</a></li>
+                <li><a href="#typography">Typography</a></li>
+                <li><a href="#wireframes">Wireframes</a></li>
+                <li><a href="#testing">Testing</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="intro">
+            <h1>Website Planning Document</h1>
+            <p>This plan is the blueprint for the MadaSnack project site. It explains the site name and purpose, the questions visitors will bring to the site, the colors and fonts that will carry the design, and the layout of the home page on small and large screens.</p>
+        </div>
+
+        <section class="card" id="site-name" aria-labelledby="site-name-title">
+            <h2 id="site-name-title">Site Name</h2>
+            <p><strong>MadaSnack</strong></p>
+            <p>The name combines <em>Mada</em>, short for Madagascar, with <em>Snack</em>, the heart of the site. It is short, easy to remember, and says exactly what a visitor will find: traditional Malagasy snacks, how to make them, and the food culture behind them.</p>
+            <p>Optional domain: <code>madasnack.com</code></p>
+            <p>The logo is a simple bowl and spoon mark in the site colors, saved as <code>images/foodlogo.svg</code>.</p>
+        </section>
+
+        <section class="card" id="site-purpose" aria-labelledby="site-purpose-title">
+            <h2 id="site-purpose-title">Site Purpose</h2>
+            <p>MadaSnack is a small hub for traditional Malagasy food. The site introduces popular snacks such as mofo gasy, mokary, and koba, then offers simple step-by-step recipes with ingredients and cooking tips. It also explains when these foods are served, from everyday breakfasts to family celebrations, so that someone new to Malagasy cooking can understand both the food and its place in the culture.</p>
+            <p>The site provides:</p>
+            <ul>
+                <li>An illustrated introduction to popular Malagasy snacks.</li>
+                <li>Recipes with ingredients, preparation steps, and cooking tips.</li>
+                <li>Short notes on food culture and celebrations.</li>
+                <li>A contact area for questions, recipe requests, and shared family recipes.</li>
+            </ul>
+        </section>
+
+        <section class="card" id="scenarios" aria-labelledby="scenarios-title">
+            <h2 id="scenarios-title">Scenarios</h2>
+            <p>These are questions asked by a typical visitor: someone curious about Malagasy food who has never cooked it before.</p>
+            <ul class="scenarios">
+                <li>What snack should I try first if I am new to Malagasy food?</li>
+                <li>How do I make mofo gasy at home, and what ingredients and tools do I need?</li>
+                <li>Which foods are served at a Malagasy celebration, and why are they important?</li>
+                <li>Can I send in my family's recipe or ask a question about a recipe on the site?</li>
+            </ul>
+        </section>
+
+        <section class="card" id="color-schema" aria-labelledby="color-schema-title">
+            <h2 id="color-schema-title">Color Schema</h2>
+            <p>The palette comes from the food itself: toasted rice, dark cocoa, ripe mango, and the warm cream of fresh batter. The dark and light pairings keep text readable while the mango adds energy to highlights.</p>
+            <ul class="swatches">
+                <li class="swatch">
+                    <span class="swatch-color swatch-cocoa"></span>
+                    <p><strong>Cocoa</strong> <code>#512C1E</code><br>Header, footer, headings, buttons, and the border of the wireframe sections.</p>
+                </li>
+                <li class="swatch">
+                    <span class="swatch-color swatch-mango"></span>
+                    <p><strong>Mango</strong> <code>#F5A13B</code><br>Accent color: hero background, section borders, link hover states, and highlights.</p>
+                </li>
+                <li class="swatch">
+                    <span class="swatch-color swatch-cream"></span>
+                    <p><strong>Cream</strong> <code>#FFF1DC</code><br>Background for cards, recipe panels, and other content blocks.</p>
+                </li>
+                <li class="swatch">
+                    <span class="swatch-color swatch-vanilla"></span>
+                    <p><strong>Vanilla</strong> <code>#FFF3E1</code><br>Text on dark backgrounds and the background of page sections.</p>
+                </li>
+                <li class="swatch">
+                    <span class="swatch-color swatch-brown"></span>
+                    <p><strong>Deep Brown</strong> <code>#5D3729</code><br>Body text and small labels.</p>
+                </li>
+                <li class="swatch">
+                    <span class="swatch-color swatch-sand"></span>
+                    <p><strong>Sand</strong> <code>#D9AD7D</code><br>Image placeholders, thin borders, and quiet dividers.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="card" id="typography" aria-labelledby="typography-title">
+            <h2 id="typography-title">Typography</h2>
+            <p>Two web fonts are used. Both are loaded from Google Fonts, with a safe system fallback in case they do not load.</p>
+
+            <h3>Fraunces (headings)</h3>
+            <p>Used for the site name, all headings, and short pull quotes. It has a warm, slightly rounded serif look that suits food and storytelling.</p>
+            <div class="font-sample">
+                <p class="font-sample-heading">Discover the Taste of Madagascar</p>
+                <small>Fraunces, 600 and 700 &mdash; h1, h2, h3, brand</small>
+            </div>
+
+            <h3>Karla (body)</h3>
+            <p>Used for paragraphs, lists, navigation, labels, and buttons. It is a clean sans-serif that stays readable at small sizes and on phones.</p>
+            <div class="font-sample">
+                <p class="font-sample-body">Mofo gasy is a soft rice cake cooked in a special pan and often eaten for breakfast with coffee or honey.</p>
+                <small>Karla, 400 and 600 &mdash; body text, navigation, captions, buttons</small>
+            </div>
+        </section>
+
+        <section class="card" id="wireframes" aria-labelledby="wireframes-title">
+            <h2 id="wireframes-title">Wireframes</h2>
+            <p>Two sketches of the home page layout. Boxes stand for content and images; no real content is needed at this stage.</p>
+            <div class="wireframes">
+                <figure class="wireframe">
+                    <svg viewBox="0 0 300 620" role="img" aria-labelledby="wf-mobile-title" xmlns="http://www.w3.org/2000/svg">
+                        <title id="wf-mobile-title">Mobile wireframe: stacked header, hero, snack cards, and footer</title>
+                        <rect x="1" y="1" width="298" height="618" rx="14" fill="#fff8ee" stroke="#512c1e" stroke-width="2"/>
+                        <rect x="12" y="12" width="276" height="46" rx="7" fill="#512c1e"/>
+                        <circle cx="32" cy="35" r="10" fill="#f5a13b"/>
+                        <rect x="50" y="28" width="72" height="7" rx="3.5" fill="#fff3e1"/>
+                        <rect x="50" y="40" width="48" height="4" rx="2" fill="#fff3e1" opacity="0.65"/>
+                        <rect x="248" y="27" width="26" height="3" rx="1.5" fill="#fff3e1"/>
+                        <rect x="248" y="34" width="26" height="3" rx="1.5" fill="#fff3e1"/>
+                        <rect x="248" y="41" width="26" height="3" rx="1.5" fill="#fff3e1"/>
+                        <rect x="12" y="66" width="276" height="150" rx="7" fill="#f5a13b"/>
+                        <rect x="24" y="78" width="252" height="92" rx="4" fill="#d9ad7d" stroke="#512c1e" stroke-width="1.5" stroke-dasharray="5 4"/>
+                        <line x1="24" y1="78" x2="276" y2="170" stroke="#512c1e" stroke-width="1" opacity="0.35"/>
+                        <line x1="276" y1="78" x2="24" y2="170" stroke="#512c1e" stroke-width="1" opacity="0.35"/>
+                        <rect x="62" y="184" width="176" height="9" rx="4.5" fill="#512c1e"/>
+                        <rect x="84" y="200" width="132" height="5" rx="2.5" fill="#512c1e" opacity="0.6"/>
+                        <rect x="12" y="232" width="124" height="9" rx="4.5" fill="#512c1e"/>
+                        <rect x="12" y="250" width="276" height="80" rx="7" fill="#fff1dc" stroke="#512c1e" stroke-width="1.5"/>
+                        <rect x="20" y="258" width="96" height="64" rx="4" fill="#d9ad7d" stroke="#512c1e" stroke-width="1" stroke-dasharray="4 3"/>
+                        <line x1="20" y1="258" x2="116" y2="322" stroke="#512c1e" stroke-width="1" opacity="0.3"/>
+                        <line x1="116" y1="258" x2="20" y2="322" stroke="#512c1e" stroke-width="1" opacity="0.3"/>
+                        <rect x="126" y="272" width="100" height="7" rx="3.5" fill="#5d3729"/>
+                        <rect x="126" y="286" width="140" height="4" rx="2" fill="#5d3729" opacity="0.5"/>
+                        <rect x="12" y="338" width="276" height="80" rx="7" fill="#fff1dc" stroke="#512c1e" stroke-width="1.5"/>
+                        <rect x="20" y="346" width="96" height="64" rx="4" fill="#d9ad7d" stroke="#512c1e" stroke-width="1" stroke-dasharray="4 3"/>
+                        <line x1="20" y1="346" x2="116" y2="410" stroke="#512c1e" stroke-width="1" opacity="0.3"/>
+                        <line x1="116" y1="346" x2="20" y2="410" stroke="#512c1e" stroke-width="1" opacity="0.3"/>
+                        <rect x="126" y="360" width="100" height="7" rx="3.5" fill="#5d3729"/>
+                        <rect x="126" y="374" width="140" height="4" rx="2" fill="#5d3729" opacity="0.5"/>
+                        <rect x="12" y="426" width="276" height="80" rx="7" fill="#fff1dc" stroke="#512c1e" stroke-width="1.5"/>
+                        <rect x="20" y="434" width="96" height="64" rx="4" fill="#d9ad7d" stroke="#512c1e" stroke-width="1" stroke-dasharray="4 3"/>
+                        <line x1="20" y1="434" x2="116" y2="498" stroke="#512c1e" stroke-width="1" opacity="0.3"/>
+                        <line x1="116" y1="434" x2="20" y2="498" stroke="#512c1e" stroke-width="1" opacity="0.3"/>
+                        <rect x="126" y="448" width="100" height="7" rx="3.5" fill="#5d3729"/>
+                        <rect x="126" y="462" width="140" height="4" rx="2" fill="#5d3729" opacity="0.5"/>
+                        <rect x="12" y="514" width="276" height="56" rx="7" fill="#fff1dc" stroke="#512c1e" stroke-width="1.5"/>
+                        <rect x="26" y="528" width="110" height="7" rx="3.5" fill="#5d3729"/>
+                        <rect x="26" y="544" width="220" height="4" rx="2" fill="#5d3729" opacity="0.55"/>
+                        <rect x="26" y="554" width="180" height="4" rx="2" fill="#5d3729" opacity="0.55"/>
+                        <rect x="12" y="578" width="276" height="30" rx="7" fill="#512c1e"/>
+                        <rect x="96" y="590" width="108" height="5" rx="2.5" fill="#fff3e1"/>
+                    </svg>
+                    <figcaption><strong>Mobile.</strong> A stacked layout: logo and menu button, a full-width hero with the photo and title, three snack cards one below another, a recipe info panel, and the footer.</figcaption>
+                </figure>
+
+                <figure class="wireframe">
+                    <svg viewBox="0 0 900 600" role="img" aria-labelledby="wf-desktop-title" xmlns="http://www.w3.org/2000/svg">
+                        <title id="wf-desktop-title">Desktop wireframe: header with inline navigation, split hero, and three snack cards in a row</title>
+                        <rect x="1" y="1" width="898" height="598" rx="12" fill="#fff8ee" stroke="#512c1e" stroke-width="2"/>
+                        <rect x="16" y="16" width="868" height="58" rx="7" fill="#512c1e"/>
+                        <circle cx="42" cy="45" r="12" fill="#f5a13b"/>
+                        <rect x="62" y="39" width="80" height="8" rx="4" fill="#fff3e1"/>
+                        <rect x="62" y="51" width="56" height="5" rx="2.5" fill="#fff3e1" opacity="0.65"/>
+                        <rect x="588" y="41" width="40" height="7" rx="3.5" fill="#fff3e1" opacity="0.85"/>
+                        <rect x="642" y="41" width="44" height="7" rx="3.5" fill="#fff3e1" opacity="0.85"/>
+                        <rect x="700" y="41" width="50" height="7" rx="3.5" fill="#fff3e1" opacity="0.85"/>
+                        <rect x="764" y="41" width="46" height="7" rx="3.5" fill="#fff3e1" opacity="0.85"/>
+                        <rect x="824" y="41" width="48" height="7" rx="3.5" fill="#fff3e1" opacity="0.85"/>
+                        <rect x="16" y="86" width="868" height="190" rx="7" fill="#f5a13b"/>
+                        <rect x="32" y="102" width="420" height="158" rx="4" fill="#d9ad7d" stroke="#512c1e" stroke-width="1.5" stroke-dasharray="5 4"/>
+                        <line x1="32" y1="102" x2="452" y2="260" stroke="#512c1e" stroke-width="1" opacity="0.35"/>
+                        <line x1="452" y1="102" x2="32" y2="260" stroke="#512c1e" stroke-width="1" opacity="0.35"/>
+                        <rect x="476" y="130" width="300" height="12" rx="6" fill="#512c1e"/>
+                        <rect x="476" y="152" width="240" height="7" rx="3.5" fill="#512c1e" opacity="0.75"/>
+                        <rect x="476" y="170" width="360" height="5" rx="2.5" fill="#5d3729" opacity="0.55"/>
+                        <rect x="476" y="182" width="320" height="5" rx="2.5" fill="#5d3729" opacity="0.55"/>
+                        <rect x="476" y="194" width="280" height="5" rx="2.5" fill="#5d3729" opacity="0.55"/>
+                        <rect x="476" y="214" width="120" height="26" rx="13" fill="#512c1e"/>
+                        <rect x="500" y="224" width="72" height="6" rx="3" fill="#fff3e1"/>
+                        <rect x="16" y="296" width="160" height="10" rx="5" fill="#512c1e"/>
+                        <rect x="16" y="316" width="280" height="150" rx="7" fill="#fff1dc" stroke="#512c1e" stroke-width="1.5"/>
+                        <rect x="26" y="326" width="260" height="90" rx="4" fill="#d9ad7d" stroke="#512c1e" stroke-width="1" stroke-dasharray="4 3"/>
+                        <line x1="26" y1="326" x2="286" y2="416" stroke="#512c1e" stroke-width="1" opacity="0.3"/>
+                        <line x1="286" y1="326" x2="26" y2="416" stroke="#512c1e" stroke-width="1" opacity="0.3"/>
+                        <rect x="26" y="426" width="120" height="8" rx="4" fill="#5d3729"/>
+                        <rect x="26" y="440" width="190" height="5" rx="2.5" fill="#5d3729" opacity="0.5"/>
+                        <rect x="310" y="316" width="280" height="150" rx="7" fill="#fff1dc" stroke="#512c1e" stroke-width="1.5"/>
+                        <rect x="320" y="326" width="260" height="90" rx="4" fill="#d9ad7d" stroke="#512c1e" stroke-width="1" stroke-dasharray="4 3"/>
+                        <line x1="320" y1="326" x2="580" y2="416" stroke="#512c1e" stroke-width="1" opacity="0.3"/>
+                        <line x1="580" y1="326" x2="320" y2="416" stroke="#512c1e" stroke-width="1" opacity="0.3"/>
+                        <rect x="320" y="426" width="120" height="8" rx="4" fill="#5d3729"/>
+                        <rect x="320" y="440" width="190" height="5" rx="2.5" fill="#5d3729" opacity="0.5"/>
+                        <rect x="604" y="316" width="280" height="150" rx="7" fill="#fff1dc" stroke="#512c1e" stroke-width="1.5"/>
+                        <rect x="614" y="326" width="260" height="90" rx="4" fill="#d9ad7d" stroke="#512c1e" stroke-width="1" stroke-dasharray="4 3"/>
+                        <line x1="614" y1="326" x2="874" y2="416" stroke="#512c1e" stroke-width="1" opacity="0.3"/>
+                        <line x1="874" y1="326" x2="614" y2="416" stroke="#512c1e" stroke-width="1" opacity="0.3"/>
+                        <rect x="614" y="426" width="120" height="8" rx="4" fill="#5d3729"/>
+                        <rect x="614" y="440" width="190" height="5" rx="2.5" fill="#5d3729" opacity="0.5"/>
+                        <rect x="16" y="486" width="868" height="64" rx="7" fill="#fff1dc" stroke="#512c1e" stroke-width="1.5"/>
+                        <rect x="32" y="502" width="150" height="8" rx="4" fill="#5d3729"/>
+                        <rect x="32" y="518" width="420" height="5" rx="2.5" fill="#5d3729" opacity="0.55"/>
+                        <rect x="32" y="528" width="380" height="5" rx="2.5" fill="#5d3729" opacity="0.55"/>
+                        <rect x="32" y="538" width="320" height="5" rx="2.5" fill="#5d3729" opacity="0.55"/>
+                        <rect x="16" y="566" width="868" height="26" rx="7" fill="#512c1e"/>
+                        <rect x="378" y="576" width="144" height="5" rx="2.5" fill="#fff3e1"/>
+                    </svg>
+                    <figcaption><strong>Desktop.</strong> The same content in a wider layout: the navigation sits beside the logo, the hero splits into a photo and a text column with a call to action, and the three snack cards sit in one row above the info panel.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="card" id="testing" aria-labelledby="testing-title">
+            <h2 id="testing-title">Testing</h2>
+            <p>Before submitting, this document and the project pages will be checked with the class tools:</p>
+            <ul>
+                <li>HTML validated with the W3C Nu HTML Checker, with no errors.</li>
+                <li>CSS validated with the W3C CSS Validator, with no errors.</li>
+                <li>Accessibility, best practices, SEO, and performance checked with Lighthouse.</li>
+                <li>Color contrast between text and backgrounds checked against WCAG AA.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>MadaSnack website plan &mdash; WDD 131, Project Week 5</p>
+    </footer>
+</body>
+</html>

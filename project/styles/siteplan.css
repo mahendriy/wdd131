@@ -1,0 +1,332 @@
+/* MadaSnack website planning document
+   Colors and fonts listed in the plan are the ones used on this page. */
+
+:root {
+    --cocoa: #512c1e;
+    --mango: #f5a13b;
+    --cream: #fff1dc;
+    --vanilla: #fff3e1;
+    --sand: #d9ad7d;
+    --brown: #5d3729;
+    --rule: #e7ded3;
+    --muted: #7d6154;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #ffffff;
+    color: var(--brown);
+    font-family: "Karla", Arial, Helvetica, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+}
+
+h1,
+h2 {
+    color: var(--cocoa);
+    font-family: "Fraunces", Georgia, "Times New Roman", serif;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+h1 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(2rem, 4vw, 2.6rem);
+    letter-spacing: -0.01em;
+}
+
+h2 {
+    margin: 0 0 0.7rem;
+    font-size: 1.4rem;
+}
+
+h3 {
+    margin: 1.7rem 0 0.45rem;
+    color: var(--cocoa);
+    font-family: "Karla", Arial, Helvetica, sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+p {
+    margin: 0 0 0.9rem;
+}
+
+a {
+    color: var(--cocoa);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+a:hover,
+a:focus-visible {
+    color: #8a4a1c;
+}
+
+code {
+    color: #7a4a33;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.88em;
+}
+
+/* Header */
+
+.page-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.4rem 1.5rem;
+    padding: 1.4rem 1.25rem 1.5rem;
+    background: var(--cocoa);
+    color: var(--vanilla);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    color: var(--vanilla);
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.brand img {
+    width: 32px;
+    height: 32px;
+}
+
+.brand:hover,
+.brand:focus-visible {
+    color: var(--mango);
+}
+
+.doc-label {
+    margin: 0;
+    color: var(--mango);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.page-header nav {
+    flex-basis: 100%;
+    margin-top: 0.5rem;
+}
+
+.page-header nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 1.4rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.page-header nav a {
+    color: rgba(255, 243, 225, 0.82);
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+.page-header nav a:hover,
+.page-header nav a:focus-visible {
+    color: var(--mango);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Main content */
+
+main {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 3rem;
+}
+
+.intro {
+    padding-bottom: 2.25rem;
+}
+
+.intro p {
+    max-width: 62ch;
+    color: var(--muted);
+    font-size: 1.1rem;
+}
+
+section.card {
+    padding: 2.1rem 0;
+    border-top: 1px solid var(--rule);
+}
+
+section.card > p,
+section.card > ul,
+section.card > ol {
+    max-width: 68ch;
+}
+
+ul,
+ol {
+    padding-left: 1.2rem;
+}
+
+li {
+    margin-bottom: 0.4rem;
+}
+
+li::marker {
+    color: var(--sand);
+}
+
+.scenarios li {
+    margin-bottom: 0.55rem;
+}
+
+/* Color schema */
+
+.swatches {
+    display: grid;
+    gap: 1.1rem 2rem;
+    margin: 1.4rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.swatch {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+}
+
+.swatch-color {
+    flex: 0 0 auto;
+    width: 46px;
+    height: 46px;
+    border: 1px solid rgba(81, 44, 30, 0.22);
+    border-radius: 2px;
+}
+
+.swatch-cocoa {
+    background: var(--cocoa);
+}
+
+.swatch-mango {
+    background: var(--mango);
+}
+
+.swatch-cream {
+    background: var(--cream);
+}
+
+.swatch-vanilla {
+    background: var(--vanilla);
+}
+
+.swatch-brown {
+    background: var(--brown);
+}
+
+.swatch-sand {
+    background: var(--sand);
+}
+
+.swatch p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.55;
+}
+
+.swatch strong {
+    color: var(--cocoa);
+}
+
+/* Typography */
+
+.font-sample {
+    margin: 1rem 0 0;
+}
+
+.font-sample p {
+    margin: 0 0 0.4rem;
+}
+
+.font-sample-heading {
+    color: var(--cocoa);
+    font-family: "Fraunces", Georgia, "Times New Roman", serif;
+    font-size: 1.9rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.font-sample-body {
+    font-family: "Karla", Arial, Helvetica, sans-serif;
+    font-size: 1.05rem;
+}
+
+.font-sample small {
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+/* Wireframes */
+
+.wireframes {
+    display: grid;
+    gap: 2rem;
+    margin-top: 1.4rem;
+}
+
+.wireframe {
+    margin: 0;
+}
+
+.wireframe svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.wireframe figcaption {
+    margin-top: 0.7rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.55;
+}
+
+.wireframe figcaption strong {
+    color: var(--cocoa);
+}
+
+/* Footer */
+
+footer {
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+footer p {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 1.4rem 1.25rem;
+}
+
+@media (min-width: 700px) {
+    .swatches {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .wireframes {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr);
+        gap: 1.75rem;
+        align-items: start;
+    }
+}

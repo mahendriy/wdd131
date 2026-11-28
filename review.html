@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your product review has been submitted. See your review confirmation and total review count for the WDD 131 product review assignment.">
+    <meta name="author" content="Jean Mahandrisoa Razafintsalama">
+    <title>Review Confirmation | WDD 131</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/products.js" defer></script>
+    <script src="scripts/review.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="course-label">WDD 131 &middot; Dynamic Web Fundamentals</p>
+            <h1>Review Confirmation</h1>
+            <p class="tagline">Thank you for taking the time to share your experience.</p>
+        </div>
+    </header>
+
+    <main id="main-content" class="page-shell">
+        <section class="confirmation-card" aria-labelledby="confirmation-title">
+            <div class="success-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+            </div>
+
+            <p class="confirmation-eyebrow">Review received</p>
+            <h2 id="confirmation-title">Thanks for sharing!</h2>
+            <p class="confirmation-message" id="confirmationMessage">
+                Your feedback has been recorded successfully.
+            </p>
+
+            <div class="review-count" aria-live="polite">
+                <span class="count-number" id="reviewCount">0</span>
+                <span class="count-label" id="reviewCountLabel">reviews completed</span>
+            </div>
+
+            <dl class="review-summary" id="reviewSummary" hidden>
+                <div class="summary-row">
+                    <dt>Product</dt>
+                    <dd id="summaryProduct"></dd>
+                </div>
+                <div class="summary-row">
+                    <dt>Overall rating</dt>
+                    <dd id="summaryRating"></dd>
+                </div>
+                <div class="summary-row">
+                    <dt>Date of installation</dt>
+                    <dd id="summaryDate"></dd>
+                </div>
+                <div class="summary-row">
+                    <dt>Useful features</dt>
+                    <dd id="summaryFeatures"></dd>
+                </div>
+                <div class="summary-row" id="summaryNameRow" hidden>
+                    <dt>Reviewer</dt>
+                    <dd id="summaryName"></dd>
+                </div>
+                <div class="summary-row summary-row-review" id="summaryReviewRow" hidden>
+                    <dt>Written review</dt>
+                    <dd id="summaryReview"></dd>
+                </div>
+            </dl>
+
+            <p class="privacy-note">Your review count is saved in this browser using localStorage.</p>
+
+            <a class="back-link" href="form.html">Write Another Review</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>
+            &copy;<span id="currentyear"></span>
+            Jean Mahandrisoa Razafintsalama | Madagascar
+        </p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

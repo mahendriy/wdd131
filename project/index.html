@@ -3,62 +3,268 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Discover traditional Malagasy snacks, recipes, and food culture.">
+    <meta name="description" content="MadaSnack is a warm guide to traditional Malagasy snacks, home recipes, and the food culture of Madagascar.">
     <meta name="author" content="Jean Mahandrisoa Razafintsalama">
-    <title>MadaSnack | Malagasy Food</title>
-    <link rel="stylesheet" href="styles/madafood.css">
+    <meta name="theme-color" content="#512c1e">
+    <title>MadaSnack | Discover the Taste of Madagascar</title>
+    <link rel="icon" href="images/foodlogo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Karla:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/madasnack.css">
+    <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-    <header class="site-header" id="home">
-        <a class="brand" href="#home">
-            <img src="images/foodlogo.svg" alt="">
-            <span>MadaSnack</span>
-        </a>
-        <nav aria-label="Main navigation">
-            <a href="#home">Home</a>
-            <a href="#snacks">Snacks</a>
-            <a href="#recipes">Recipes</a>
-            <a href="#culture">Culture</a>
-            <a href="#contact">Contact</a>
-        </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>MadaSnack</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span class="nav-toggle-bars" aria-hidden="true"></span>
+                <span class="nav-toggle-text">Menu</span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Main">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="snacks.html">Snacks</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <main id="main">
         <section class="hero" aria-labelledby="hero-title">
-            <div class="hero-banner">
-                <img src="images/lasary.jpg" alt="lasary">
+            <div class="wrap">
+                <div class="hero-copy">
+                    <p class="eyebrow">Malagasy kitchen, one bite at a time</p>
+                    <h1 id="hero-title">Discover the taste of Madagascar.</h1>
+                    <p class="lede">Rice cakes at dawn, peanut sweets at a family gathering, and a bright tomato relish on every table. MadaSnack is a small guide to the snacks and dishes that carry Malagasy food culture.</p>
+                    <div class="button-row">
+                        <a class="button button--primary" href="snacks.html">Explore the snacks</a>
+                        <a class="button button--secondary" href="recipes.html">Find a recipe</a>
+                    </div>
+                    <dl class="hero-facts">
+                        <div>
+                            <dt>6</dt>
+                            <dd>snacks to meet</dd>
+                        </div>
+                        <div>
+                            <dt>6</dt>
+                            <dd>recipes to cook</dd>
+                        </div>
+                        <div>
+                            <dt>1</dt>
+                            <dd>island to taste</dd>
+                        </div>
+                    </dl>
+                </div>
+                <div class="hero-media">
+                    <img src="images/mofo-gasy-740.webp"
+                         srcset="images/mofo-gasy-480.webp 480w, images/mofo-gasy-740.webp 740w"
+                         sizes="(min-width: 900px) 520px, 100vw"
+                         width="740" height="444"
+                         alt="A blue bowl filled with golden, honeycombed mofo gasy rice cakes beside a jar of honey."
+                         fetchpriority="high" decoding="async">
+                    <p class="photo-note">Mofo gasy, the warm morning bread of the highlands.</p>
+                </div>
             </div>
-            <h1 id="hero-title">Discover the Taste of Madagascar!</h1>
-            <p>Traditional snacks and delicious homemade recipes.</p>
         </section>
 
-        <section class="snacks" id="snacks" aria-labelledby="snacks-title">
-            <h2 id="snacks-title">Popular Malagasy Snacks</h2>
-            <div class="snack-list">
-                <article class="snack-card">
-                    <img src="images/mofo-gasy.jpg" alt="Freshly made mofo gasy">
-                    <h3>Mofo Gasy</h3>
-                </article>
-                <article class="snack-card">
-                    <img src="images/malagasy-style-fried-rice.jpg" alt="Malagasy-style fried rice">
-                    <h3>Mokary</h3>
-                </article>
-                <article class="snack-card">
-                    <img src="images/koba.jpg" alt="Traditional Malagasy koba">
-                    <h3>Koba</h3>
-                </article>
+        <section class="section" aria-labelledby="featured-title">
+            <div class="wrap">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Start here</p>
+                        <h2 id="featured-title">Three snacks to know</h2>
+                    </div>
+                    <p>New to Malagasy food? Begin with the morning classic, a celebration cake, and a bright table relish.</p>
+                </div>
+
+                <div class="card-grid card-grid--3">
+                    <article class="snack-card">
+                        <a class="snack-card-media" href="recipes.html?recipe=mofo-gasy">
+                            <img src="images/mofo-gasy-480.webp"
+                                 srcset="images/mofo-gasy-480.webp 480w, images/mofo-gasy-740.webp 740w"
+                                 sizes="(min-width: 700px) 360px, 100vw"
+                                 width="740" height="444"
+                                 alt="Golden mofo gasy rice cakes piled in a blue bowl."
+                                 loading="lazy" decoding="async">
+                        </a>
+                        <div class="snack-card-body">
+                            <span class="tag">Sweet</span>
+                            <h3><a href="recipes.html?recipe=mofo-gasy">Mofo gasy</a></h3>
+                            <p>A soft rice cake with a honeycomb top, sold at morning kiosks and eaten with coffee or honey.</p>
+                            <a class="card-link" href="recipes.html?recipe=mofo-gasy">Get the recipe</a>
+                        </div>
+                    </article>
+
+                    <article class="snack-card">
+                        <a class="snack-card-media" href="recipes.html?recipe=koba">
+                            <img src="images/koba-480.webp"
+                                 srcset="images/koba-480.webp 480w, images/koba-740.webp 740w"
+                                 sizes="(min-width: 700px) 360px, 100vw"
+                                 width="740" height="494"
+                                 alt="A roll of koba wrapped in banana leaves, cut open to show the dark peanut filling."
+                                 loading="lazy" decoding="async">
+                        </a>
+                        <div class="snack-card-body">
+                            <span class="tag">Celebration</span>
+                            <h3><a href="recipes.html?recipe=koba">Koba</a></h3>
+                            <p>A dense cake of rice flour and peanuts, wrapped in banana leaves and sliced thin for a crowd.</p>
+                            <a class="card-link" href="recipes.html?recipe=koba">Get the recipe</a>
+                        </div>
+                    </article>
+
+                    <article class="snack-card">
+                        <a class="snack-card-media" href="recipes.html?recipe=lasary">
+                            <img src="images/lasary-480.webp"
+                                 srcset="images/lasary-480.webp 480w, images/lasary-740.webp 740w"
+                                 sizes="(min-width: 700px) 360px, 100vw"
+                                 width="740" height="492"
+                                 alt="A black bowl of tomato and onion lasary with a wooden spoon and fresh herbs."
+                                 loading="lazy" decoding="async">
+                        </a>
+                        <div class="snack-card-body">
+                            <span class="tag">Savory</span>
+                            <h3><a href="recipes.html?recipe=lasary">Lasary</a></h3>
+                            <p>A juicy tomato and onion relish with lime and herbs, made to wake up a plate of rice.</p>
+                            <a class="card-link" href="recipes.html?recipe=lasary">Get the recipe</a>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="section-link"><a class="button button--secondary" href="snacks.html">See all six snacks</a></p>
             </div>
         </section>
 
-        <section class="info-panel" id="recipes" aria-labelledby="recipes-title">
-            <h2 id="recipes-title">Traditional Recipes</h2>
-            <p>Ingredients <span aria-hidden="true">|</span> Preparation <span aria-hidden="true">|</span> Cooking Tips</p>
-            <span class="anchor-target" id="culture" aria-hidden="true"></span>
+        <section class="section section--cream" aria-labelledby="daily-title">
+            <div class="wrap">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">A small daily ritual</p>
+                        <h2 id="daily-title">Today's snack</h2>
+                    </div>
+                    <p>One snack from the shelf, chosen fresh each day. Come back tomorrow for another.</p>
+                </div>
+
+                <div class="daily-pick" id="daily-snack">
+                    <img src="images/koba-480.webp"
+                         srcset="images/koba-480.webp 480w, images/koba-740.webp 740w"
+                         sizes="(min-width: 760px) 220px, 100vw"
+                         width="740" height="494"
+                         alt="A roll of koba wrapped in banana leaves, cut open to show the dark peanut filling."
+                         loading="lazy" decoding="async">
+                    <div>
+                        <p class="eyebrow eyebrow--light">Today's snack</p>
+                        <h3>Koba</h3>
+                        <p>A dense, caramel-sweet cake of rice flour and peanuts, wrapped in banana leaves and sliced thin.</p>
+                        <a class="button button--mango" href="snacks.html#snack-koba">Meet this snack</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="recipe-feature-title">
+            <div class="wrap feature">
+                <div class="feature-media">
+                    <img src="images/romazava-740.webp"
+                         srcset="images/romazava-480.webp 480w, images/romazava-740.webp 740w"
+                         sizes="(min-width: 800px) 520px, 100vw"
+                         width="740" height="555"
+                         alt="A blue bowl of romazava beef and greens stew served beside white rice."
+                         loading="lazy" decoding="async">
+                </div>
+                <div class="feature-copy">
+                    <p class="eyebrow">From the kitchen</p>
+                    <h2 id="recipe-feature-title">Romazava, the national dish</h2>
+                    <p>Beef simmers with tomato, onion, garlic, and ginger until it is tender. Then handfuls of greens go in at the end, keeping their color and their gentle bite. It is a home dish, a restaurant dish, and a point of pride all at once.</p>
+                    <ul class="check-list">
+                        <li>One pot and about two hours</li>
+                        <li>Watercress, spinach, or mustard greens</li>
+                        <li>Served with rice and sakay on the side</li>
+                    </ul>
+                    <a class="button button--primary" href="recipes.html?recipe=romazava">Cook romazava</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--cream" aria-labelledby="culture-teaser-title">
+            <div class="wrap feature feature--reverse">
+                <div class="feature-media">
+                    <img src="images/koba-740.webp"
+                         srcset="images/koba-480.webp 480w, images/koba-740.webp 740w"
+                         sizes="(min-width: 800px) 520px, 100vw"
+                         width="740" height="494"
+                         alt="Koba wrapped in banana leaves on a wooden table."
+                         loading="lazy" decoding="async">
+                </div>
+                <div class="feature-copy">
+                    <p class="eyebrow">Food and memory</p>
+                    <h2 id="culture-teaser-title">More than a meal</h2>
+                    <p>In Madagascar, food marks the shape of the day and the shape of a family. Rice is the center of the plate, snacks fill the hours between meals, and certain dishes appear when people gather to remember, celebrate, or welcome someone home.</p>
+                    <a class="button button--secondary" href="culture.html">Read the food stories</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--mango" aria-labelledby="cta-title">
+            <div class="wrap cta">
+                <div>
+                    <p class="eyebrow">Your table</p>
+                    <h2 id="cta-title">Have a family recipe to share?</h2>
+                    <p>Tell us what you cook, ask about an ingredient, or send in a snack we should add to the shelf. The contact form is part of the project and saves your note in this browser.</p>
+                </div>
+                <a class="button button--primary" href="contact.html">Write to MadaSnack</a>
+            </div>
         </section>
     </main>
 
-    <footer id="contact">
-        <p>About Us <span aria-hidden="true">|</span> Contact <span aria-hidden="true">|</span> Social Media</p>
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                    <span>MadaSnack</span>
+                </a>
+                <p>A small kitchen guide to the snacks, recipes, and food culture of Madagascar.</p>
+            </div>
+
+            <nav aria-label="Footer">
+                <h2 class="footer-heading">Explore</h2>
+                <ul>
+                    <li><a href="snacks.html">Snacks</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <h2 class="footer-heading">Project</h2>
+                <ul>
+                    <li><a href="references.html">References and image credits</a></li>
+                    <li><a href="siteplan.html">Website planning document</a></li>
+                </ul>
+                <p class="footer-note">A WDD 131 project by Jean Mahandrisoa Razafintsalama.</p>
+            </div>
+        </div>
+
+        <div class="wrap footer-bottom">
+            <p>&copy; <span id="year">2026</span> MadaSnack.</p>
+            <p>Built for WDD 131.</p>
+        </div>
     </footer>
+
+    <script src="scripts/data.js" defer></script>
+    <script src="scripts/madasnack.js" defer></script>
 </body>
 </html>

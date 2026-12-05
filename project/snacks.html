@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet six traditional Malagasy snacks, from mofo gasy and koba to lasary and vary gasy. Filter the shelf and save your favorites.">
+    <meta name="author" content="Jean Mahandrisoa Razafintsalama">
+    <meta name="theme-color" content="#512c1e">
+    <title>The Snack Shelf | MadaSnack</title>
+    <link rel="icon" href="images/foodlogo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Karla:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/madasnack.css">
+    <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>MadaSnack</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span class="nav-toggle-bars" aria-hidden="true"></span>
+                <span class="nav-toggle-text">Menu</span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Main">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="snacks.html" aria-current="page">Snacks</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero" aria-labelledby="page-title">
+            <div class="wrap">
+                <p class="eyebrow">The snack shelf</p>
+                <h1 id="page-title">Small bites, big flavor.</h1>
+                <p>Malagasy snacks are a map of the island: rice from the highlands, coconut from the coast, peanuts from the market, and a little heat from the garden. Search the shelf, filter by mood, and heart the ones you want to remember.</p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="shelf-title">
+            <div class="wrap">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Six to start</p>
+                        <h2 id="shelf-title">Find your next snack</h2>
+                    </div>
+                    <p>Use the search box or the filters. Your saved snacks stay in this browser, even after you close the page.</p>
+                </div>
+
+                <div class="snack-controls">
+                    <div class="search-field">
+                        <label for="snack-search">Search the shelf</label>
+                        <input type="search" id="snack-search" name="snack-search"
+                               placeholder="Try rice, peanut, tomato, or street"
+                               autocomplete="off">
+                    </div>
+
+                    <button class="button button--secondary" id="surprise-button" type="button">
+                        Surprise me
+                    </button>
+
+                    <div class="filters" role="group" aria-label="Filter snacks by type">
+                        <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All</button>
+                        <button class="filter-button" type="button" data-filter="sweet" aria-pressed="false">Sweet</button>
+                        <button class="filter-button" type="button" data-filter="savory" aria-pressed="false">Savory</button>
+                        <button class="filter-button" type="button" data-filter="street" aria-pressed="false">Street food</button>
+                        <button class="filter-button" type="button" data-filter="celebration" aria-pressed="false">Celebration</button>
+                    </div>
+                </div>
+
+                <p class="results-line" id="snack-status" role="status" aria-live="polite">Showing 6 of 6 snacks</p>
+                <div class="surprise-result" id="surprise-result" aria-live="polite" hidden></div>
+
+                <noscript>
+                    <p class="notice">The searchable shelf uses JavaScript. Please enable JavaScript to browse the snack cards and their recipes.</p>
+                </noscript>
+
+                <div class="card-grid card-grid--3" id="snack-grid"></div>
+            </div>
+        </section>
+
+        <section class="section section--cream" aria-labelledby="saved-title">
+            <div class="wrap">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Your shelf</p>
+                        <h2 id="saved-title" tabindex="-1">Saved snacks</h2>
+                    </div>
+                    <p id="saved-count">0 saved snacks</p>
+                </div>
+
+                <p id="saved-empty">Tap the heart on a snack to keep it here. Your choices stay in this browser.</p>
+                <ul class="saved-list" id="saved-snacks"></ul>
+            </div>
+        </section>
+
+        <section class="section section--mango" aria-labelledby="snack-cta-title">
+            <div class="wrap cta">
+                <div>
+                    <p class="eyebrow">From shelf to stove</p>
+                    <h2 id="snack-cta-title">Every snack has a recipe.</h2>
+                    <p>Pick a dish, read the ingredients, and save it to your recipe box for the next time you cook.</p>
+                </div>
+                <a class="button button--primary" href="recipes.html">Open the recipe box</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                    <span>MadaSnack</span>
+                </a>
+                <p>A small kitchen guide to the snacks, recipes, and food culture of Madagascar.</p>
+            </div>
+
+            <nav aria-label="Footer">
+                <h2 class="footer-heading">Explore</h2>
+                <ul>
+                    <li><a href="snacks.html">Snacks</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <h2 class="footer-heading">Project</h2>
+                <ul>
+                    <li><a href="references.html">References and image credits</a></li>
+                    <li><a href="siteplan.html">Website planning document</a></li>
+                </ul>
+                <p class="footer-note">A WDD 131 project by Jean Mahandrisoa Razafintsalama.</p>
+            </div>
+        </div>
+
+        <div class="wrap footer-bottom">
+            <p>&copy; <span id="year">2026</span> MadaSnack.</p>
+            <p>Built for WDD 131.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/data.js" defer></script>
+    <script src="scripts/madasnack.js" defer></script>
+    <script src="scripts/snacks.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Six home recipes from Madagascar: mofo gasy, koba, lasary, romazava, voanjobory sy hena kisoa, and vary gasy. Save your favorites to a local recipe box.">
+    <meta name="author" content="Jean Mahandrisoa Razafintsalama">
+    <meta name="theme-color" content="#512c1e">
+    <title>Recipes | MadaSnack</title>
+    <link rel="icon" href="images/foodlogo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Karla:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/madasnack.css">
+    <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>MadaSnack</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span class="nav-toggle-bars" aria-hidden="true"></span>
+                <span class="nav-toggle-text">Menu</span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Main">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="snacks.html">Snacks</a></li>
+                    <li><a href="recipes.html" aria-current="page">Recipes</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero" aria-labelledby="page-title">
+            <div class="wrap">
+                <p class="eyebrow">The recipe box</p>
+                <h1 id="page-title">Cook something Malagasy.</h1>
+                <p>Six recipes, from a quick tomato relish to a slow peanut cake. Choose a dish on the left, read the method, and save the ones you want to cook. The recipe box remembers your choices in this browser.</p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="finder-title">
+            <div class="wrap">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Pick a dish</p>
+                        <h2 id="finder-title">The recipe finder</h2>
+                    </div>
+                    <p>Every recipe includes ingredients, step-by-step instructions, and notes for the home kitchen.</p>
+                </div>
+
+                <noscript>
+                    <p class="notice">The interactive recipe finder uses JavaScript. Please enable JavaScript to read the recipes and save them to your recipe box.</p>
+                </noscript>
+
+                <div class="recipe-layout">
+                    <div class="recipe-index-wrap">
+                        <h2>Recipe index</h2>
+                        <p>Choose a recipe to open it.</p>
+                        <div class="recipe-index" id="recipe-index"></div>
+                    </div>
+
+                    <div class="recipe-detail" id="recipe-detail"></div>
+                </div>
+
+                <p class="visually-hidden" id="recipe-status" role="status" aria-live="polite"></p>
+
+                <section class="recipe-box" aria-labelledby="recipe-box-title">
+                    <h2 id="recipe-box-title" tabindex="-1">My recipe box</h2>
+                    <p class="recipe-box-count" id="recipe-box-count">0 saved recipes</p>
+                    <p id="recipe-box-empty">Save a recipe and it will appear here. Your recipe box stays in this browser.</p>
+                    <ul class="recipe-box-list" id="recipe-box-list"></ul>
+                </section>
+            </div>
+        </section>
+
+        <section class="section section--mango" aria-labelledby="recipe-cta-title">
+            <div class="wrap cta">
+                <div>
+                    <p class="eyebrow">A note for cooks</p>
+                    <h2 id="recipe-cta-title">Taste as you go.</h2>
+                    <p>Salt, chili, and lime are personal in every kitchen. Use the amounts here as a starting point, then adjust the dish to your table.</p>
+                </div>
+                <a class="button button--primary" href="contact.html">Ask a cooking question</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                    <span>MadaSnack</span>
+                </a>
+                <p>A small kitchen guide to the snacks, recipes, and food culture of Madagascar.</p>
+            </div>
+
+            <nav aria-label="Footer">
+                <h2 class="footer-heading">Explore</h2>
+                <ul>
+                    <li><a href="snacks.html">Snacks</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <h2 class="footer-heading">Project</h2>
+                <ul>
+                    <li><a href="references.html">References and image credits</a></li>
+                    <li><a href="siteplan.html">Website planning document</a></li>
+                </ul>
+                <p class="footer-note">A WDD 131 project by Jean Mahandrisoa Razafintsalama.</p>
+            </div>
+        </div>
+
+        <div class="wrap footer-bottom">
+            <p>&copy; <span id="year">2026</span> MadaSnack.</p>
+            <p>Built for WDD 131.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/data.js" defer></script>
+    <script src="scripts/madasnack.js" defer></script>
+    <script src="scripts/recipes.js" defer></script>
+</body>
+</html>

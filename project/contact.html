@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ask a question, share a family recipe, or suggest a Malagasy snack. The MadaSnack contact form is a WDD 131 project with custom validation.">
+    <meta name="author" content="Jean Mahandrisoa Razafintsalama">
+    <meta name="theme-color" content="#512c1e">
+    <title>Contact | MadaSnack</title>
+    <link rel="icon" href="images/foodlogo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Karla:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/madasnack.css">
+    <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>MadaSnack</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span class="nav-toggle-bars" aria-hidden="true"></span>
+                <span class="nav-toggle-text">Menu</span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Main">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="snacks.html">Snacks</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero" aria-labelledby="page-title">
+            <div class="wrap">
+                <p class="eyebrow">Say hello</p>
+                <h1 id="page-title">What are you cooking?</h1>
+                <p>Ask about an ingredient, share a family recipe, or tell us about a snack that belongs on the shelf. The form is part of this class project, so your message is saved in your browser rather than sent to a server.</p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="contact-title">
+            <div class="wrap contact-layout">
+                <form class="form-card" id="contact-form" action="#" method="post" novalidate>
+                    <h2 id="contact-title">Write to MadaSnack</h2>
+                    <p>Fields marked with an asterisk are required.</p>
+
+                    <noscript>
+                        <p class="notice">This form uses JavaScript for validation and for saving your note in this browser. Please enable JavaScript to use it.</p>
+                    </noscript>
+
+                    <div class="form-grid">
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="name">Your name *</label>
+                                <input type="text" id="name" name="name" autocomplete="name"
+                                       required minlength="2" aria-describedby="name-error">
+                                <p class="error" id="name-error" aria-live="polite"></p>
+                            </div>
+
+                            <div class="field">
+                                <label for="email">Email address *</label>
+                                <input type="email" id="email" name="email" autocomplete="email"
+                                       required aria-describedby="email-error">
+                                <p class="error" id="email-error" aria-live="polite"></p>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="topic">Message topic *</label>
+                                <select id="topic" name="topic" required aria-describedby="topic-error">
+                                    <option value="">Choose a topic</option>
+                                    <option value="recipe question">A recipe question</option>
+                                    <option value="family recipe">A family recipe to share</option>
+                                    <option value="snack suggestion">A snack suggestion</option>
+                                    <option value="something else">Something else</option>
+                                </select>
+                                <p class="error" id="topic-error" aria-live="polite"></p>
+                            </div>
+
+                            <div class="field">
+                                <label for="snack">Favorite snack <span class="optional">(optional)</span></label>
+                                <select id="snack" name="snack">
+                                    <option value="">No favorite yet</option>
+                                    <option value="mofo-gasy">Mofo gasy</option>
+                                    <option value="koba">Koba</option>
+                                    <option value="lasary">Lasary</option>
+                                    <option value="romazava">Romazava</option>
+                                    <option value="voanjobory">Voanjobory sy hena kisoa</option>
+                                    <option value="vary-gasy">Vary gasy</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Your message *</label>
+                            <textarea id="message" name="message" rows="7" required minlength="20"
+                                      maxlength="600" aria-describedby="message-hint message-counter message-error"></textarea>
+                            <p class="hint" id="message-hint">Tell us what you are cooking, what you would like to know, or which recipe reminds you of home.</p>
+                            <p class="counter" id="message-counter">0 of 600 characters</p>
+                            <p class="error" id="message-error" aria-live="polite"></p>
+                        </div>
+
+                        <div class="field checkbox-field">
+                            <div class="checkbox-row">
+                                <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error">
+                                <label for="consent">I understand that this can be shared in the client feedback. *</label>
+                            </div>
+                            <p class="error" id="consent-error" aria-live="polite"></p>
+                        </div>
+
+                        <div class="form-actions">
+                            <button class="button button--primary" type="submit">Send message</button>
+                            <p class="form-note">No message leaves your device.</p>
+                        </div>
+
+                        <div class="form-status" id="form-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+                    </div>
+                </form>
+
+                <aside class="contact-aside" aria-label="Contact notes and questions">
+                    <div class="aside-card">
+                        <h2>A note about this form</h2>
+                        <p>MadaSnack is a student project for WDD 131. The form does not send email. It validates your answers, shows a confirmation, and stores the message in your browser so you can see JavaScript and localStorage at work.</p>
+                        <p id="saved-message-count">0 messages saved in this browser</p>
+                    </div>
+
+                    <div class="faq">
+                        <h2>Quick questions</h2>
+
+                        <details>
+                            <summary>What should I try first?</summary>
+                            <p>Start with mofo gasy for breakfast or lasary beside a simple rice dish. Both are forgiving and give you a feel for the flavors.</p>
+                        </details>
+
+                        <details>
+                            <summary>Can I use jasmine rice?</summary>
+                            <p>Yes. Jasmine rice works in the fried rice and as a side for the stews. For mofo gasy, use rice flour rather than cooked rice.</p>
+                        </details>
+
+                        <details>
+                            <summary>Is koba gluten-free?</summary>
+                            <p>Koba is made with rice flour and peanuts, so it is naturally gluten-free. Check any packaged ingredients if you are cooking for someone with a severe allergy.</p>
+                        </details>
+
+                        <details>
+                            <summary>Where can I find Bambara groundnuts?</summary>
+                            <p>Look in African, Caribbean, or international grocery stores, or order them online. Black-eyed peas are a good substitute in voanjobory sy hena kisoa.</p>
+                        </details>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section section--mango" aria-labelledby="contact-cta-title">
+            <div class="wrap cta">
+                <div>
+                    <p class="eyebrow">Keep exploring</p>
+                    <h2 id="contact-cta-title">Not sure what to cook yet?</h2>
+                    <p>Browse the snack shelf first, then follow a recipe when something catches your eye.</p>
+                </div>
+                <a class="button button--primary" href="snacks.html">Back to the snacks</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                    <span>MadaSnack</span>
+                </a>
+                <p>A small kitchen guide to the snacks, recipes, and food culture of Madagascar.</p>
+            </div>
+
+            <nav aria-label="Footer">
+                <h2 class="footer-heading">Explore</h2>
+                <ul>
+                    <li><a href="snacks.html">Snacks</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <h2 class="footer-heading">Project</h2>
+                <ul>
+                    <li><a href="references.html">References and image credits</a></li>
+                    <li><a href="siteplan.html">Website planning document</a></li>
+                </ul>
+                <p class="footer-note">A WDD 131 project by Jean Mahandrisoa Razafintsalama.</p>
+            </div>
+        </div>
+
+        <div class="wrap footer-bottom">
+            <p>&copy; <span id="year">2026</span> MadaSnack.</p>
+            <p>Built for WDD 131.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/madasnack.js" defer></script>
+    <script src="scripts/contact.js" defer></script>
+</body>
+</html>
